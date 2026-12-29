@@ -1,0 +1,116 @@
+﻿* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #eef2ff;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    background: white;
+    width: 100%;
+    max-width: 650px;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.1);
+}
+
+h1 {
+    text-align: center;
+    color: #4338ca;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.language-select {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.language-select div {
+    flex: 1;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+    color: #333;
+}
+
+select, textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+    margin-bottom: 20px;
+}
+
+textarea {
+    height: 120px;
+    resize: vertical;
+}
+
+button {
+    width: 100%;
+    padding: 13px;
+    background: #4338ca;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #312e81;
+}
+
+button:disabled {
+    background: #999;
+    cursor: not-allowed;
+}
+
+.result-box {
+    margin-top: 25px;
+}
+
+.copy-btn {
+    background: #059669;
+}
+
+.copy-btn:hover {
+    background: #047857;
+}
+
+#message {
+    margin-top: 15px;
+    text-align: center;
+    color: #4338ca;
+}
+
+@media (max-width: 500px) {
+    .language-select {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .container {
+        padding: 22px;
+    }
+}
